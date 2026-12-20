@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" role="img">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#e5eafd"/>
+      <stop offset="1" stop-color="#c6d3f0"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="520" rx="26" fill="url(#bg)"/>
+  <circle cx="144" cy="90" r="157" fill="#b5c5e9" opacity=".65"/>
+  <rect x="95" y="58" width="710" height="410" rx="16" fill="#fff" opacity=".97"/>
+  <path d="M111 58h678a16 16 0 0 1 16 16v39H95V74a16 16 0 0 1 16-16Z" fill="#f3f6f4"/>
+  <circle cx="120" cy="86" r="6" fill="#d2dbd6"/>
+  <circle cx="142" cy="86" r="6" fill="#d2dbd6"/>
+  <circle cx="164" cy="86" r="6" fill="#d2dbd6"/>
+  <rect x="117" y="135" width="132" height="307" rx="10" fill="#294f3e"/>
+  <path d="M144 168h23v27h-23z" fill="#b8d28d" rx="5"/>
+  <path d="M150 177h11M150 184h11" stroke="#315c46" stroke-width="2" stroke-linecap="round"/>
+  <rect x="177" y="176" width="48" height="9" rx="4.5" fill="#f3f6f1" opacity=".9"/>
+  <rect x="135" y="218" width="94" height="27" rx="7" fill="#668a70"/>
+  <circle cx="151" cy="231" r="4" fill="#d4e4c5"/>
+  <rect x="164" y="227" width="48" height="7" rx="3.5" fill="#fff" opacity=".9"/>
+  <rect x="139" y="264" width="75" height="7" rx="3.5" fill="#a6bba7" opacity=".8"/>
+  <rect x="139" y="291" width="61" height="7" rx="3.5" fill="#a6bba7" opacity=".55"/>
+  <rect x="139" y="318" width="72" height="7" rx="3.5" fill="#a6bba7" opacity=".55"/>
+  <text x="281" y="159" fill="#24372b" font-family="Arial,sans-serif" font-size="23" font-weight="700">Policy overview</text>
+  <text x="281" y="182" fill="#839087" font-family="Arial,sans-serif" font-size="13">Customer and renewal management</text>
+  <g>
+    <rect x="281" y="203" width="147" height="75" rx="9" fill="#f5f8f5" stroke="#e5ebe6"/>
+    <text x="296" y="226" fill="#869189" font-family="Arial,sans-serif" font-size="11">ACTIVE POLICIES</text>
+    <text x="296" y="258" fill="#315c46" font-family="Arial,sans-serif" font-size="28" font-weight="700">128</text>
+    <circle cx="399" cy="246" r="13" fill="#dfebd9"/>
+    <path d="m393 246 4 4 8-9" fill="none" stroke="#54805e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g>
+    <rect x="448" y="203" width="147" height="75" rx="9" fill="#f5f8f5" stroke="#e5ebe6"/>
+    <text x="463" y="226" fill="#869189" font-family="Arial,sans-serif" font-size="11">RENEWALS DUE</text>
+    <text x="463" y="258" fill="#315c46" font-family="Arial,sans-serif" font-size="28" font-weight="700">12</text>
+    <circle cx="566" cy="246" r="13" fill="#f8ead2"/>
+    <path d="M566 238v8l5 3" fill="none" stroke="#ba8741" stroke-width="2" stroke-linecap="round"/>
+  </g>
+  <g>
+    <rect x="615" y="203" width="147" height="75" rx="9" fill="#f5f8f5" stroke="#e5ebe6"/>
+    <text x="630" y="226" fill="#869189" font-family="Arial,sans-serif" font-size="11">CUSTOMERS</text>
+    <text x="630" y="258" fill="#315c46" font-family="Arial,sans-serif" font-size="28" font-weight="700">84</text>
+    <circle cx="733" cy="246" r="13" fill="#e1eaf0"/>
+    <circle cx="733" cy="242" r="4" fill="#7191a3"/>
+    <path d="M725 253c1-6 15-6 16 0" fill="#7191a3"/>
+  </g>
+  <rect x="281" y="297" width="481" height="32" rx="6" fill="#eaf0eb"/>
+  <text x="297" y="318" fill="#526257" font-family="Arial,sans-serif" font-size="11" font-weight="700">CUSTOMER</text>
+  <text x="478" y="318" fill="#526257" font-family="Arial,sans-serif" font-size="11" font-weight="700">POLICY</text>
+  <text x="603" y="318" fill="#526257" font-family="Arial,sans-serif" font-size="11" font-weight="700">EXPIRY</text>
+  <text x="703" y="318" fill="#526257" font-family="Arial,sans-serif" font-size="11" font-weight="700">STATUS</text>
+  <g fill="#75847a" font-family="Arial,sans-serif" font-size="11">
+    <text x="297" y="355">Customer record</text><text x="478" y="355">Auto cover</text><text x="603" y="355">14 Jun</text>
+    <text x="297" y="389">Customer record</text><text x="478" y="389">Vehicle policy</text><text x="603" y="389">22 Jun</text>
+    <text x="297" y="423">Customer record</text><text x="478" y="423">Auto cover</text><text x="603" y="423">30 Jun</text>
+  </g>
+  <g>
+    <rect x="696" y="342" width="54" height="18" rx="9" fill="#f8ead2"/>
+    <text x="703" y="355" fill="#9b713a" font-family="Arial,sans-serif" font-size="9">RENEW</text>
+    <rect x="696" y="376" width="54" height="18" rx="9" fill="#e2eddf"/>
+    <text x="707" y="389" fill="#54805e" font-family="Arial,sans-serif" font-size="9">ACTIVE</text>
+    <rect x="696" y="410" width="54" height="18" rx="9" fill="#f8ead2"/>
+    <text x="703" y="423" fill="#9b713a" font-family="Arial,sans-serif" font-size="9">RENEW</text>
+  </g>
+</svg>

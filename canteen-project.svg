@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" role="img">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#e5eafd"/>
+      <stop offset="1" stop-color="#c6d3f0"/>
+    </linearGradient>
+    <linearGradient id="food" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#f6c982"/>
+      <stop offset="1" stop-color="#e89c52"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="520" rx="26" fill="url(#bg)"/>
+  <circle cx="748" cy="93" r="152" fill="#b3c2e8" opacity=".55"/>
+  <rect x="95" y="58" width="710" height="410" rx="16" fill="#fff" opacity=".96"/>
+  <path d="M111 58h678a16 16 0 0 1 16 16v39H95V74a16 16 0 0 1 16-16Z" fill="#f3f6f1"/>
+  <circle cx="120" cy="86" r="6" fill="#d2dbd0"/>
+  <circle cx="142" cy="86" r="6" fill="#d2dbd0"/>
+  <circle cx="164" cy="86" r="6" fill="#d2dbd0"/>
+  <rect x="117" y="135" width="132" height="307" rx="10" fill="#315c46"/>
+  <circle cx="151" cy="169" r="15" fill="#b8d28d"/>
+  <rect x="177" y="162" width="47" height="10" rx="5" fill="#f3f6f1" opacity=".9"/>
+  <rect x="135" y="211" width="94" height="27" rx="7" fill="#6c9271"/>
+  <path d="M146 222h53" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
+  <rect x="138" y="259" width="78" height="7" rx="3.5" fill="#a6bba7" opacity=".8"/>
+  <rect x="138" y="285" width="64" height="7" rx="3.5" fill="#a6bba7" opacity=".55"/>
+  <rect x="138" y="311" width="75" height="7" rx="3.5" fill="#a6bba7" opacity=".55"/>
+  <rect x="138" y="337" width="55" height="7" rx="3.5" fill="#a6bba7" opacity=".55"/>
+  <text x="281" y="161" fill="#24372b" font-family="Arial,sans-serif" font-size="24" font-weight="700">Campus canteen</text>
+  <text x="281" y="185" fill="#839087" font-family="Arial,sans-serif" font-size="13">Today's menu and orders</text>
+  <rect x="281" y="207" width="482" height="44" rx="8" fill="#f3f6f1"/>
+  <circle cx="304" cy="229" r="8" fill="#9ab18d"/>
+  <rect x="324" y="223" width="126" height="11" rx="5" fill="#c5d1c5"/>
+  <rect x="705" y="218" width="41" height="22" rx="11" fill="#dfe9d8"/>
+  <g>
+    <rect x="281" y="272" width="147" height="148" rx="10" fill="#f6f8f4" stroke="#e6ebe3"/>
+    <rect x="292" y="283" width="125" height="74" rx="7" fill="#f6e5c7"/>
+    <circle cx="354" cy="320" r="25" fill="#fff4dd"/>
+    <circle cx="354" cy="320" r="18" fill="url(#food)"/>
+    <circle cx="347" cy="314" r="3" fill="#729253"/>
+    <circle cx="361" cy="327" r="3" fill="#729253"/>
+    <rect x="294" y="370" width="74" height="8" rx="4" fill="#708174"/>
+    <rect x="294" y="389" width="44" height="6" rx="3" fill="#b2bdb2"/>
+    <rect x="390" y="384" width="24" height="18" rx="5" fill="#315c46"/>
+  </g>
+  <g>
+    <rect x="448" y="272" width="147" height="148" rx="10" fill="#f6f8f4" stroke="#e6ebe3"/>
+    <rect x="459" y="283" width="125" height="74" rx="7" fill="#f4e3d8"/>
+    <circle cx="521" cy="320" r="25" fill="#fff1e8"/>
+    <path d="M503 324c5-18 29-19 36 0-7 12-28 12-36 0Z" fill="#d99570"/>
+    <circle cx="512" cy="315" r="3" fill="#7e9a5c"/>
+    <circle cx="531" cy="328" r="3" fill="#7e9a5c"/>
+    <rect x="461" y="370" width="74" height="8" rx="4" fill="#708174"/>
+    <rect x="461" y="389" width="44" height="6" rx="3" fill="#b2bdb2"/>
+    <rect x="557" y="384" width="24" height="18" rx="5" fill="#315c46"/>
+  </g>
+  <g>
+    <rect x="615" y="272" width="147" height="148" rx="10" fill="#f6f8f4" stroke="#e6ebe3"/>
+    <rect x="626" y="283" width="125" height="74" rx="7" fill="#e2ece0"/>
+    <circle cx="688" cy="320" r="25" fill="#f5f8ee"/>
+    <path d="M670 322c0-15 36-15 36 0v9h-36Z" fill="#d7a254"/>
+    <path d="M674 318h28" stroke="#78915d" stroke-width="5" stroke-linecap="round"/>
+    <rect x="628" y="370" width="74" height="8" rx="4" fill="#708174"/>
+    <rect x="628" y="389" width="44" height="6" rx="3" fill="#b2bdb2"/>
+    <rect x="724" y="384" width="24" height="18" rx="5" fill="#315c46"/>
+  </g>
+</svg>
